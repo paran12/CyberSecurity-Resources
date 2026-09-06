@@ -686,6 +686,7 @@ An Open-Source Evaluation](https://www.marshall.edu/forensics/files/CERVELLONEAD
 - [ZipRecruiter](https://www.ziprecruiter.com/candidate/suggested-jobs)
 - [Remote Jobs](https://dynamitejobs.com/)
 - [Teal - AI Resume builder](https://app.tealhq.com/home)
+- [ResumeAI - AI resume builder & free ATS checker](https://withresumeai.com/) — 3/day anonymous, 10/day free account; State of ATS 2026 (738 employers; Workday 37.9%)
 ### Regular Expressions (REGEX) Resources
 - [regex101: build, test, and debug regex](https://regex101.com/)
 - [regex101: build, test, and debug regex](https://regex101.com/r/HbdrnZ/1)
