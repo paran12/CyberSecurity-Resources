@@ -157,6 +157,7 @@
 - [Tool Analysis Result Sheet - Tool evaluation sheet for evaluating tools.](https://jpcertcc.github.io/ToolAnalysisResultSheet/)
 - [Ventoy - open source tool to create bootable USB drive for ISO/WIM/IMG/VHD(x)/EFI files.  With ventoy, you don't need to format the disk over and over, you just need to copy the ISO/WIM/IMG/VHD(x)/EFI files to the USB drive and boot them directly.  You can copy many files at a time and ventoy will give you a boot menu to select them](https://www.ventoy.net/en/index.html)
 - [WhatsMyName Web - This tool allows you to enumerate usernames across many websites](https://whatsmyname.app/)
+- [UserSearch - Some username searches are free and need no account. The platform also supports email and phone research across integrated public and premium data sources; full access requires an account, and premium data is paid.](https://usersearch.com/)
 - [These forensic tools expose any photo's hidden data - Komando.com - List of forensic tools to find hidden data in images.](https://www.komando.com/tech-tips/these-forensic-tools-expose-any-photos-hidden-data/479566/)
 - [Beginners CTF Guide: Finding Hidden Data in Images | InfoSec Write-ups](https://infosecwriteups.com/beginners-ctf-guide-finding-hidden-data-in-images-e3be9e34ae0d)
 - [Kali Linux Forums - A community forum for Kali Linux users, providing support, discussions, and tips for using the popular penetration testing and cybersecurity distribution.](https://forums.kali.org/)
